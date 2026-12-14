@@ -1,0 +1,113 @@
+{
+  "C1_id_11111": {
+    "perm": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "order": 1,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 0,
+    "elapsed_sec": 0.0,
+    "hardest_p": 0,
+    "hardest_p_nodes": 0,
+    "hardest_p_sec": 0.0
+  },
+  "C2_swap_2111": {
+    "perm": [
+      1,
+      0,
+      2,
+      3,
+      4
+    ],
+    "order": 2,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 269118272622,
+    "elapsed_sec": 3570.21,
+    "hardest_p": 85,
+    "hardest_p_nodes": 267795436543,
+    "hardest_p_sec": 3529.88
+  },
+  "C3_2swap_221": {
+    "perm": [
+      1,
+      0,
+      3,
+      2,
+      4
+    ],
+    "order": 2,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 13891558230,
+    "elapsed_sec": 668.41,
+    "hardest_p": 85,
+    "hardest_p_nodes": 11874541682,
+    "hardest_p_sec": 157.04
+  },
+  "C4_3cyc_311": {
+    "perm": [
+      1,
+      2,
+      0,
+      3,
+      4
+    ],
+    "order": 3,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 341473274360,
+    "elapsed_sec": 4703.34,
+    "hardest_p": 85,
+    "hardest_p_nodes": 329308513350,
+    "hardest_p_sec": 4492.14
+  },
+  "C5_4cyc_41": {
+    "perm": [
+      1,
+      2,
+      3,
+      0,
+      4
+    ],
+    "order": 4,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 170427464817,
+    "elapsed_sec": 2547.29,
+    "hardest_p": 85,
+    "hardest_p_nodes": 144702191847,
+    "hardest_p_sec": 1901.94
+  },
+  "C6_3x2_ord6": {
+    "perm": [
+      1,
+      2,
+      0,
+      4,
+      3
+    ],
+    "order": 6,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 17965406122,
+    "elapsed_sec": 835.39,
+    "hardest_p": 85,
+    "hardest_p_nodes": 9966425518,
+    "hardest_p_sec": 143.49
+  },
+  "C7_5cyc_5": {
+    "perm": [
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "order": 5,
+    "range_proved_unsat": "1..85",
+    "total_nodes": 67814000000,
+    "hardest_p": 85,
+    "hardest_p_nodes": 31695114676,
+    "hardest_p_sec": 1428.21
+  }
+}

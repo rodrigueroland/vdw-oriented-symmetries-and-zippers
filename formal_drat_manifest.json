@@ -1,0 +1,745 @@
+[
+  {
+    "theorem": "zipper_C1_id_11111_p85_N171",
+    "vars": 425,
+    "clauses": 18790,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 2,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 85,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cname": "C1_id_11111"
+    }
+  },
+  {
+    "theorem": "zipper_C2_swap_2111_p43_N171",
+    "vars": 215,
+    "clauses": 6966,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 47561,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 43,
+      "perm": [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      "cname": "C2_swap_2111"
+    }
+  },
+  {
+    "theorem": "zipper_C3_2swap_221_p43_N171",
+    "vars": 215,
+    "clauses": 8729,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 2896182,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 43,
+      "perm": [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      "cname": "C3_2swap_221"
+    }
+  },
+  {
+    "theorem": "zipper_C4_3cyc_311_p29_N171",
+    "vars": 145,
+    "clauses": 4872,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 14659,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 29,
+      "perm": [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "cname": "C4_3cyc_311"
+    }
+  },
+  {
+    "theorem": "zipper_C5_4cyc_41_p22_N171",
+    "vars": 110,
+    "clauses": 4323,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 21560,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 22,
+      "perm": [
+        1,
+        2,
+        3,
+        0,
+        4
+      ],
+      "cname": "C5_4cyc_41"
+    }
+  },
+  {
+    "theorem": "zipper_C6_3x2_ord6_p17_N171",
+    "vars": 85,
+    "clauses": 2074,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 28181,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 17,
+      "perm": [
+        1,
+        2,
+        0,
+        4,
+        3
+      ],
+      "cname": "C6_3x2_ord6"
+    }
+  },
+  {
+    "theorem": "zipper_C7_5cyc_5_p17_N171",
+    "vars": 85,
+    "clauses": 3763,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 3115,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 17,
+      "perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "cname": "C7_5cyc_5"
+    }
+  },
+  {
+    "theorem": "zipper_C7_5cyc_5_p34_N171",
+    "vars": 170,
+    "clauses": 13380,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 881816,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 34,
+      "perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "cname": "C7_5cyc_5"
+    }
+  },
+  {
+    "theorem": "zipper_C7_5cyc_5_p41_N171",
+    "vars": 205,
+    "clauses": 15777,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 17093045,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 41,
+      "perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "cname": "C7_5cyc_5"
+    }
+  },
+  {
+    "theorem": "zipper_C7_5cyc_5_p51_N171",
+    "vars": 255,
+    "clauses": 18987,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 59999826,
+    "verified": true,
+    "meta": {
+      "kind": "zipper",
+      "N": 171,
+      "p": 51,
+      "perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "cname": "C7_5cyc_5"
+    }
+  },
+  {
+    "theorem": "tpdw_r2_pi0_id_odd_M7",
+    "vars": 8,
+    "clauses": 20,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 29,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 7,
+      "r": 2,
+      "perm": [
+        0,
+        1
+      ],
+      "short_cls": "pi0_id"
+    }
+  },
+  {
+    "theorem": "tpdw_r2_pi0_id_even_M10",
+    "vars": 10,
+    "clauses": 28,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 48,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 10,
+      "r": 2,
+      "perm": [
+        0,
+        1
+      ],
+      "short_cls": "pi0_id"
+    }
+  },
+  {
+    "theorem": "tpdw_r2_pi1_swap_odd_M9",
+    "vars": 10,
+    "clauses": 34,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 85,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 9,
+      "r": 2,
+      "perm": [
+        1,
+        0
+      ],
+      "short_cls": "pi1_swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r2_pi1_swap_even_M10",
+    "vars": 10,
+    "clauses": 30,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 86,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 10,
+      "r": 2,
+      "perm": [
+        1,
+        0
+      ],
+      "short_cls": "pi1_swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r3_pi0_id_odd_M13",
+    "vars": 21,
+    "clauses": 88,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 217,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 13,
+      "r": 3,
+      "perm": [
+        0,
+        1,
+        2
+      ],
+      "short_cls": "pi0_id"
+    }
+  },
+  {
+    "theorem": "tpdw_r3_pi0_id_even_M28",
+    "vars": 42,
+    "clauses": 320,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 2219,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 28,
+      "r": 3,
+      "perm": [
+        0,
+        1,
+        2
+      ],
+      "short_cls": "pi0_id"
+    }
+  },
+  {
+    "theorem": "tpdw_r3_pi1_1swap_odd_M25",
+    "vars": 39,
+    "clauses": 296,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 1176,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 25,
+      "r": 3,
+      "perm": [
+        1,
+        0,
+        2
+      ],
+      "short_cls": "pi1_1swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r3_pi1_1swap_even_M26",
+    "vars": 39,
+    "clauses": 283,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 2540,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 26,
+      "r": 3,
+      "perm": [
+        1,
+        0,
+        2
+      ],
+      "short_cls": "pi1_1swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r3_pi2_3cyc_odd_M19",
+    "vars": 30,
+    "clauses": 235,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 1295,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 19,
+      "r": 3,
+      "perm": [
+        1,
+        2,
+        0
+      ],
+      "short_cls": "pi2_3cyc"
+    }
+  },
+  {
+    "theorem": "tpdw_r3_pi2_3cyc_even_M18",
+    "vars": 27,
+    "clauses": 204,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 566,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 18,
+      "r": 3,
+      "perm": [
+        1,
+        2,
+        0
+      ],
+      "short_cls": "pi2_3cyc"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi0_id_odd_M41",
+    "vars": 84,
+    "clauses": 971,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 24680,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 41,
+      "r": 4,
+      "perm": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "short_cls": "pi0_id"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi0_id_even_M64",
+    "vars": 128,
+    "clauses": 2184,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 8963841,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 64,
+      "r": 4,
+      "perm": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "short_cls": "pi0_id"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi1_1swap_odd_M67",
+    "vars": 136,
+    "clauses": 2502,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 3730613,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 67,
+      "r": 4,
+      "perm": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "short_cls": "pi1_1swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi1_1swap_even_M64",
+    "vars": 128,
+    "clauses": 2196,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 8154420,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 64,
+      "r": 4,
+      "perm": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "short_cls": "pi1_1swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi2_2swap_odd_M77",
+    "vars": 156,
+    "clauses": 3313,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 6066085,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 77,
+      "r": 4,
+      "perm": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "short_cls": "pi2_2swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi2_2swap_even_M76",
+    "vars": 152,
+    "clauses": 3078,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 9305761,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 76,
+      "r": 4,
+      "perm": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "short_cls": "pi2_2swap"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi3_3cyc_odd_M49",
+    "vars": 100,
+    "clauses": 1803,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 843346,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 49,
+      "r": 4,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "short_cls": "pi3_3cyc"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi3_3cyc_even_M48",
+    "vars": 96,
+    "clauses": 1699,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 340864,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 48,
+      "r": 4,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "short_cls": "pi3_3cyc"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi4_4cyc_odd_M43",
+    "vars": 88,
+    "clauses": 1518,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 289270,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 43,
+      "r": 4,
+      "perm": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "short_cls": "pi4_4cyc"
+    }
+  },
+  {
+    "theorem": "tpdw_r4_pi4_4cyc_even_M40",
+    "vars": 80,
+    "clauses": 1300,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 197490,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 40,
+      "r": 4,
+      "perm": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "short_cls": "pi4_4cyc"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi0_odd_M67",
+    "vars": 170,
+    "clauses": 3162,
+    "mode": "DIRECT_DRAT",
+    "proof_bytes": 1342846,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 67,
+      "r": 5,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "short_cls": "pi0"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi3_3cyc_311_even_M94",
+    "vars": 235,
+    "clauses": 7566,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 1465110934,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 94,
+      "r": 5,
+      "perm": [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "short_cls": "pi3"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi4_4cyc_41_even_M94",
+    "vars": 235,
+    "clauses": 8127,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 358891494,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 94,
+      "r": 5,
+      "perm": [
+        1,
+        2,
+        3,
+        0,
+        4
+      ],
+      "short_cls": "pi4"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi5_5cyc_5_odd_M83",
+    "vars": 210,
+    "clauses": 6871,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 166117480,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 83,
+      "r": 5,
+      "perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "short_cls": "pi5"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi5_5cyc_5_even_M84",
+    "vars": 210,
+    "clauses": 6976,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 55851514,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 84,
+      "r": 5,
+      "perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "short_cls": "pi5"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi6_3x2_ord6_odd_M97",
+    "vars": 245,
+    "clauses": 8201,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 3224997226,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 97,
+      "r": 5,
+      "perm": [
+        1,
+        2,
+        0,
+        4,
+        3
+      ],
+      "short_cls": "pi6"
+    }
+  },
+  {
+    "theorem": "tpdw_r5_pi6_3x2_ord6_even_M94",
+    "vars": 235,
+    "clauses": 7584,
+    "mode": "CASCADE_BDRAT_RUP",
+    "proof_bytes": 2385377100,
+    "verified": true,
+    "meta": {
+      "kind": "point_sym",
+      "N": 94,
+      "r": 5,
+      "perm": [
+        1,
+        2,
+        0,
+        4,
+        3
+      ],
+      "short_cls": "pi6"
+    }
+  }
+]

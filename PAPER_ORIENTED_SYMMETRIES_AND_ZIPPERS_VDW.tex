@@ -1,0 +1,155 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable,microtype,hyperref,xurl}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{Oriented Point Symmetries, Block-Permutation Zippers,\\and the Reflection-Symmetry Gap in Van der Waerden Numbers $W(r, 3)$}}
+\author{Rodrigue ROLAND\\[2pt]\small\href{https://orcid.org/0009-0007-1319-7083}{\texttt{ORCID: 0009-0007-1319-7083}}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $W(r, 3)$ denote the least positive integer $N$ such that every $r$-coloring of $\{1, \dots, N\}$ contains a monochromatic $3$-term arithmetic progression ($3$-AP). Motivated by symmetry-breaking ans\"atze behind known Van der Waerden lower bounds, we study \emph{$\pi$-oriented point-symmetric colorings} satisfying $C(N + 1 - x) = \pi(C(x))$ for all $1 \le x \le \lfloor N / 2 \rfloor$, where $\pi \in S_r$ is an arbitrary permutation of the $r$ colors (not required to be an involution). We prove that central sub-interval inheritance of the same parity holds for all $\pi \in S_r$, and we determine the exact odd and even maximal valid lengths $(M_{\mathrm{odd}}(\pi), M_{\mathrm{even}}(\pi))$ across all $17$ conjugacy classes of $S_2, S_3, S_4$, and $S_5$ (covering all $5! = 120$ permutations of $S_5$).
+
+Whereas for $r \in \{2, 3, 4\}$ involutive reflection symmetries attain the global maximum $\max_{\pi \in S_r} M(\pi) = W(r, 3) - 1 \in \{8, 26, 75\}$, we prove that at $r = 5$ \emph{every} oriented point symmetry $\pi \in S_5$ terminates at $N \le 125$ (and every non-involutive class terminates at $N \le 95$), establishing a reflection-symmetry gap of at least $45$ integers below $W(5, 3) - 1 \ge 170$. Second, generalizing Herwig--Heule cyclic shift-zippers to arbitrary permutations $\sigma \in S_5$, we prove that for all $7$ conjugacy classes of $\sigma \in S_5$ and every block period $1 \le p \le 85 = \lfloor 171 / 2 \rfloor$, no $3$-AP-free $5$-coloring of $\{1, \dots, 171\}$ of the block-zipper form $C(x) = \sigma^{\lfloor (x-1)/p \rfloor}(B((x-1) \bmod p))$ exists. Third, we describe a mod-$3$ residue-class $4$-color palette decomposition explaining $W(6, 3) > 225 = 3(W(4, 3) - 1)$. All lower bounds are certified by explicit coloring strings and all oriented point-symmetry upper bounds (plus representative zipper upper bounds) are certified by formal \texttt{DRAT} proofs verified with \texttt{drat-trim}.
+\end{abstract}
+
+\section{Introduction}
+For positive integers $r, k \ge 2$, the Van der Waerden number $W(r, k)$ is the least positive integer $N$ such that every $r$-coloring of $[N] = \{1, \dots, N\}$ admits a monochromatic $k$-term arithmetic progression ($k$-AP). For $k = 3$, the known exact values are $W(2, 3) = 9$~\cite{Chvatal1970}, $W(3, 3) = 27$~\cite{Brown1974}, and $W(4, 3) = 76$~\cite{BeelerONeil1979}, while for $r = 5$ and $r = 6$ the best published lower bounds are $W(5, 3) > 170$~\cite{HerwigHeule2007} and $W(6, 3) > 225$~\cite{RabungLotts2012}.
+
+Two structural templates dominate the literature on Van der Waerden lower bounds: (i) reflection-symmetric (palindromic or twisted-palindromic) colorings, and (ii) periodic block-permutation zippers $C(x) = \sigma^{\lfloor (x-1)/p \rfloor}(B((x-1) \bmod p))$. In this work, we extend both templates to the full symmetric group $S_r$ (without restricting $\pi$ to involutions or $\sigma$ to $r$-cycles), establish complete exact threshold classifications for $r \in \{2, 3, 4, 5\}$, and rule out all $120$ permutations of $S_5$ at $N = 171$ across both families.
+
+\section{Oriented Point Symmetries and Central Inheritance}
+\begin{definition}[Oriented Point Symmetry]
+Let $r \ge 2$, $N \ge 1$, and $\pi \in S_r$. A coloring $C : [N] \to [r]$ is \emph{$\pi$-oriented point-symmetric} if
+\[ C(N + 1 - x) = \pi(C(x)) \qquad \text{for all } 1 \le x \le \lfloor N / 2 \rfloor. \]
+\end{definition}
+
+\begin{lemma}[Conjugacy Invariance]
+If $\pi' = \tau \pi \tau^{-1}$ with $\tau \in S_r$, then $C$ is a $3$-AP-free $\pi$-oriented point-symmetric coloring of $[N]$ if and only if $\tau \circ C$ is a $3$-AP-free $\pi'$-oriented point-symmetric coloring of $[N]$.
+\end{lemma}
+\begin{proof}
+Bijectivity of $\tau$ preserves $3$-AP-freeness, and for $1 \le x \le \lfloor N/2 \rfloor$, $(\tau \circ C)(N + 1 - x) = \tau(\pi(C(x))) = \pi'(\tau(C(x)))$.
+\end{proof}
+
+\begin{lemma}[Central Sub-Interval Inheritance for Arbitrary $\pi \in S_r$]
+Let $\pi \in S_r$ be any permutation (not necessarily satisfying $\pi^2 = \mathrm{id}$). If $C : [N] \to [r]$ is $3$-AP-free and $\pi$-oriented point-symmetric, then for every $1 \le M \le N$ with $M \equiv N \pmod 2$, the central restriction $I(j) = C\bigl(\frac{N - M}{2} + j\bigr)$ ($1 \le j \le M$) is also $3$-AP-free and $\pi$-oriented point-symmetric.
+\end{lemma}
+\begin{proof}
+Let $s = (N - M)/2 \in \mathbb{Z}_{\ge 0}$. Translation invariance preserves $3$-AP-freeness. For any $1 \le j \le \lfloor M / 2 \rfloor$, we have $1 \le x := s + j \le \frac{N - M}{2} + \lfloor M / 2 \rfloor = \lfloor N / 2 \rfloor$ because $N - M = 2s$ is even. Thus $x$ lies strictly in the left half of $[N]$, so $I(M + 1 - j) = C(N + 1 - x) = \pi(C(x)) = \pi(I(j))$.
+\end{proof}
+
+Hence, for every conjugacy class $[\pi] \subset S_r$, satisfiability is monotone decreasing along odd lengths and along even lengths separately, uniquely defining the maximal valid lengths $M_{\mathrm{odd}}(\pi)$, $M_{\mathrm{even}}(\pi)$, and $M(\pi) = \max(M_{\mathrm{odd}}(\pi), M_{\mathrm{even}}(\pi))$.
+
+\section{Exact Classification for \texorpdfstring{$S_2, S_3, S_4, S_5$}{S2, S3, S4, S5} and the Symmetry Gap}
+\begin{table}[htbp]
+\centering
+\caption{Exact oriented point-symmetry thresholds across all $17$ conjugacy classes of $S_2, S_3, S_4, S_5$.}
+\small
+\begin{tabular}{cccccccc}
+\toprule
+$r$ & Partition & Representative $\pi$ & $\mathrm{ord}(\pi)$ & $M_{\mathrm{odd}}(\pi)$ & $M_{\mathrm{even}}(\pi)$ & $M(\pi)$ & $W(r,3)-1$ \\
+\midrule
+2 & \texttt{[1,1]} & $\mathrm{id}\,=\,(1)(2)$ & 1 & 5 & 8 & \textbf{8} & $8$ \\
+2 & \texttt{[2]} & $(1\,2)$ & 2 & 7 & 8 & \textbf{8} & $8$ \\
+\midrule
+3 & \texttt{[1,1,1]} & $\mathrm{id}\,=\,(1)(2)(3)$ & 1 & 11 & 26 & \textbf{26} & $26$ \\
+3 & \texttt{[2,1]} & $(1\,2)(3)$ & 2 & 23 & 24 & \textbf{24} & $26$ \\
+3 & \texttt{[3]} & $(1\,2\,3)$ & 3 & 17 & 16 & \textbf{17} & $26$ \\
+\midrule
+4 & \texttt{[1,1,1,1]} & $\mathrm{id}\,=\,(1)(2)(3)(4)$ & 1 & 39 & 62 & \textbf{62} & $75$ \\
+4 & \texttt{[2,1,1]} & $(1\,2)(3)(4)$ & 2 & 65 & 62 & \textbf{65} & $75$ \\
+4 & \texttt{[2,2]} & $(1\,2)(3\,4)$ & 2 & 75 & 74 & \textbf{75} & $75$ \\
+4 & \texttt{[3,1]} & $(1\,2\,3)(4)$ & 3 & 47 & 46 & \textbf{47} & $75$ \\
+4 & \texttt{[4]} & $(1\,2\,3\,4)$ & 4 & 41 & 38 & \textbf{41} & $75$ \\
+\midrule
+5 & \texttt{[1,1,1,1,1]} & $\mathrm{id}\,=\,(1)(2)(3)(4)(5)$ & 1 & 65 & 118 & \textbf{118} & $\ge 170$ \\
+5 & \texttt{[2,1,1,1]} & $(1\,2)(3)(4)(5)$ & 2 & 125 & 120 & \textbf{125} & $\ge 170$ \\
+5 & \texttt{[2,2,1]} & $(1\,2)(3\,4)(5)$ & 2 & 123 & 122 & \textbf{123} & $\ge 170$ \\
+5 & \texttt{[3,1,1]} & $(1\,2\,3)(4)(5)$ & 3 & 95 & 92 & \textbf{95} & $\ge 170$ \\
+5 & \texttt{[3,2]} & $(1\,2\,3)(4\,5)$ & 6 & 95 & 92 & \textbf{95} & $\ge 170$ \\
+5 & \texttt{[4,1]} & $(1\,2\,3\,4)(5)$ & 4 & 93 & 92 & \textbf{93} & $\ge 170$ \\
+5 & \texttt{[5]} & $(1\,2\,3\,4\,5)$ & 5 & 81 & 82 & \textbf{82} & $\ge 170$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[The $r = 5$ Reflection-Symmetry Gap]
+For $r \in \{2, 3, 4\}$, $\max_{\pi \in S_r} M(\pi) = W(r, 3) - 1 \in \{8, 26, 75\}$. At $r = 5$, across all $120$ permutations $\pi \in S_5$, we have $\max_{\pi \in S_5} M(\pi) = 125$ (attained by $\pi = (1\,2)(3)(4)(5)$), while every non-involutive permutation ($\mathrm{ord}(\pi) \in \{3, 4, 5, 6\}$) satisfies $M(\pi) \le 95$. Consequently, no $\pi$-oriented point-symmetric $5$-coloring of $[N]$ exists for any $N \ge 126$.
+\end{theorem}
+
+\section{Universal \texorpdfstring{$S_5$}{S5} Block-Permutation Zippers at \texorpdfstring{$N = 171$}{N = 171}}
+\begin{theorem}[Universal $S_5$ Block-Zipper Impossibility at $N = 171$]
+For every permutation $\sigma \in S_5$ (all $7$ conjugacy classes) and every block period $1 \le p \le 85 = \lfloor 171 / 2 \rfloor$, there exists no $3$-AP-free $5$-coloring of $\{0, \dots, 170\}$ of the form $C(x) = \sigma^{\lfloor x / p \rfloor}(B(x \bmod p))$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Exhaustive $S_5$ block-zipper refutation summary at $N = 171$ across all $7$ conjugacy classes ($1 \le p \le 85$).}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ccccccc}
+\toprule
+Class & Partition & $\sigma$ & $\mathrm{ord}$ & Max $p$ & Hardest-$p$ Nodes & Verdict \\
+\midrule
+\texttt{C1\_id\_11111} & \texttt{[1,1,1,1,1]} & $\mathrm{id}\,=\,(1)(2)(3)(4)(5)$ & 1 & 0 & \texttt{0} & \textbf{UNSAT} \\
+\texttt{C2\_swap\_2111} & \texttt{[2,1,1,1]} & $(1\,2)(3)(4)(5)$ & 2 & 85 & \texttt{267,795,436,543} & \textbf{UNSAT} \\
+\texttt{C3\_2swap\_221} & \texttt{[2,2,1]} & $(1\,2)(3\,4)(5)$ & 2 & 85 & \texttt{11,874,541,682} & \textbf{UNSAT} \\
+\texttt{C4\_3cyc\_311} & \texttt{[3,1,1]} & $(1\,2\,3)(4)(5)$ & 3 & 85 & \texttt{329,308,513,350} & \textbf{UNSAT} \\
+\texttt{C5\_4cyc\_41} & \texttt{[4,1]} & $(1\,2\,3\,4)(5)$ & 4 & 85 & \texttt{144,702,191,847} & \textbf{UNSAT} \\
+\texttt{C7\_5cyc\_5} & \texttt{[5]} & $(1\,2\,3\,4\,5)$ & 5 & 85 & \texttt{31,695,114,676} & \textbf{UNSAT} \\
+\texttt{C6\_3x2\_ord6} & \texttt{[3,2]} & $(1\,2\,3)(4\,5)$ & 6 & 85 & \texttt{9,966,425,518} & \textbf{UNSAT} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Mod-\texorpdfstring{$3$}{3} Residue-Class Resonance in \texorpdfstring{$W(6, 3) > 225$}{W(6, 3) > 225}}
+\begin{proposition}
+Assigning the three $4$-color palettes $\mathcal{A}_{1 \bmod 3} = \{1, 3, 4, 5\}$, $\mathcal{A}_{2 \bmod 3} = \{1, 2, 5, 6\}$, and $\mathcal{A}_{0 \bmod 3} = \{2, 3, 4, 6\}$ to the residue classes modulo $3$ eliminates all monochromatic $3$-APs of common difference $3 \nmid d$ because $\mathcal{A}_0 \cap \mathcal{A}_1 \cap \mathcal{A}_2 = \varnothing$, reducing $3$-AP-freeness on $[225]$ to three independent $4$-colorings of $[75]$ ($75 = W(4, 3) - 1$) and yielding $N = 3(W(4, 3) - 1) = 225$, with an immediate $W(4, 3) = 76$ barrier on residue $1 \bmod 3$ at $N = 226$.
+\end{proposition}
+
+\section{Formal \texorpdfstring{\texttt{DRAT}}{DRAT} Certification}
+Every oriented point-symmetry upper bound $M_{\mathrm{odd}}(\pi) + 2$ and $M_{\mathrm{even}}(\pi) + 2$ in Table~1 (along with representative zipper instances) is encoded as a standalone textbook DIMACS \texttt{.cnf} formula with centralizer $C_{S_r}(\pi)$ symmetry-breaking clauses on the innermost slots and certified by a formal \texttt{.drat} refutation proof (37 proofs in total), all independently checked (\texttt{s VERIFIED}) using \texttt{drat-trim}~\cite{WetzlerHeuleHunt2014}.
+
+\appendix
+\section{Maximal Witness Certificates}
+\footnotesize
+\begin{itemize}
+\item $r=2$, \texttt{[1,1]}, $\pi=\mathrm{id}\,=\,(1)(2)$: Odd ($M=5$): \nolinkurl{11211} --- Even ($M=8$): \nolinkurl{12122121}
+\item $r=2$, \texttt{[2]}, $\pi=(1\,2)$: Odd ($M=7$): \nolinkurl{1121122} --- Even ($M=8$): \nolinkurl{11221122}
+\item $r=3$, \texttt{[1,1,1]}, $\pi=\mathrm{id}\,=\,(1)(2)(3)$: Odd ($M=11$): \nolinkurl{11221312211} --- Even ($M=26$): \nolinkurl{11232113132233223131123211}
+\item $r=3$, \texttt{[2,1]}, $\pi=(1\,2)(3)$: Odd ($M=23$): \nolinkurl{11212233132113233112122} --- Even ($M=24$): \nolinkurl{212313122323313112323121}
+\item $r=3$, \texttt{[3]}, $\pi=(1\,2\,3)$: Odd ($M=17$): \nolinkurl{11211323313122322} --- Even ($M=16$): \nolinkurl{2112123311323223}
+\item $r=4$, \texttt{[1,1,1,1]}, $\pi=\mathrm{id}\,=\,(1)(2)(3)(4)$: Odd ($M=39$): \nolinkurl{232212133113312122343221213311331212232} --- Even ($M=62$): \nolinkurl{34421443321121132321132442443322334424423112323112112334412443}
+\item $r=4$, \texttt{[2,1,1]}, $\pi=(1\,2)(3)(4)$: Odd ($M=65$): \nolinkurl{31311344241133224334341143221141124221134224343341133224144322323} --- Even ($M=62$): \nolinkurl{22134341134341221122134342234344343114343211221124343224343211}
+\item $r=4$, \texttt{[2,2]}, $\pi=(1\,2)(3\,4)$: Odd ($M=75$): \nolinkurl{432441131334312231212411243442422331433244113133431223121241124344242233143} --- Even ($M=74$): \nolinkurl{12311234332322441344233114144341224121231123433232244133423311414434122412}
+\item $r=4$, \texttt{[3,1]}, $\pi=(1\,2\,3)(4)$: Odd ($M=47$): \nolinkurl{44221244122321131344334241144121223133244323344} --- Even ($M=46$): \nolinkurl{4232332341432141221413441242332423142413113134}
+\item $r=4$, \texttt{[4]}, $\pi=(1\,2\,3\,4)$: Odd ($M=41$): \nolinkurl{13311332211242442234414331131322334422442} --- Even ($M=38$): \nolinkurl{33113234231424224241313313124314342244}
+\item $r=5$, \texttt{[1,1,1,1,1]}, $\pi=\mathrm{id}\,=\,(1)(2)(3)(4)(5)$: Odd ($M=65$): \nolinkurl{13112124432322334432324331121144544112113342323443322323442121131} --- Even ($M=118$): \nolinkurl{3452424135335523415123414332124513153552521314425345443122112213445435244131252553513154212334143215143255335314242543}
+\item $r=5$, \texttt{[2,1,1,1]}, $\pi=(1\,2)(3)(4)(5)$: Odd ($M=125$): \nolinkurl{12134543531213324435345432551512424424515511454353413321313521121532321332435345422552541441412525513454353441332123534543212} --- Even ($M=120$): \nolinkurl{523452123122452114312325534344525443435513113422151142312553355123142252114322325534344515443435513123422154112312154315}
+\item $r=5$, \texttt{[2,2,1]}, $\pi=(1\,2)(3\,4)(5)$: Odd ($M=123$): \nolinkurl{435131143553412241142435215343225443433514343515521121245225314511531212215525434325443433511434521543132231123455432242543} --- Even ($M=122$): \nolinkurl{55151121342235424253355131454414113225125233223125441335252343415154423351241144151251142232335324255445131354113421225255}
+\item $r=5$, \texttt{[3,1,1]}, $\pi=(1\,2\,3)(4)(5)$: Odd ($M=95$): \nolinkurl{43145451355221353312443421154344223253125255441124455353215313344145223414432115123355125454214} --- Even ($M=92$): \nolinkurl{24554142235221535324224241124343341155331135544551221155224114143224343343151523351334245543}
+\item $r=5$, \texttt{[3,2]}, $\pi=(1\,2\,3)(4\,5)$: Odd ($M=95$): \nolinkurl{41544154221151155425332212134221352534335345541325445141151434123351232331143544224223354255425} --- Even ($M=92$): \nolinkurl{52125522312534344321424233113311455351411414554452522524144522112211353523155151432133443234}
+\item $r=5$, \texttt{[4,1]}, $\pi=(1\,2\,3\,4)(5)$: Odd ($M=93$): \nolinkurl{522552244554423322434422134413113135533113511535225422445542422421142331141334431155113355335} --- Even ($M=92$): \nolinkurl{44552442455225432442343221553131131553531133112244224545524224245523341431134153355131135511}
+\item $r=5$, \texttt{[5]}, $\pi=(1\,2\,3\,4\,5)$: Odd ($M=81$): \nolinkurl{411434114432425514114355325532322535532122341141334341134114522521135345522545225} --- Even ($M=82$): \nolinkurl{2554554232532554414252431132113433414114125225254454223422453135255113413435115113}
+\item $W(5,3)>170$ ($N=170, p=17$): \nolinkurl{11214533133412133223251442445232443343125535513435544542311411245411551534225223515221121453313341213322325144244523244334312553551343554454231141124541155153422522351522}
+\item $W(6,3)>225$ ($N=225$): \nolinkurl{562114563322322456456114456114114322114456563563114456563456563322456456563322114322322563322563563114114456322413114563322322456456114456114114322114456563563114456563456563322456456563322114322322563322563563114114456322156}
+\end{itemize}
+\normalsize
+
+\begin{thebibliography}{9}
+\bibitem{Chvatal1970} V.~Chv\'atal, \emph{Some unknown van der Waerden numbers}, in Combinatorial Structures and their Applications, Gordon and Breach, 1970, pp.~31--33.
+\bibitem{Brown1974} T.~C.~Brown, \emph{Some new van der Waerden numbers} (preliminary report), Notices Amer.\ Math.\ Soc.\ \textbf{21} (1974), A-432.
+\bibitem{BeelerONeil1979} M.~D.~Beeler and P.~E.~O'Neil, \emph{Some new van der Waerden numbers}, Discrete Math.\ \textbf{28} (1979), 135--146.
+\bibitem{HerwigHeule2007} P.~R.~Herwig, M.~J.~H.~Heule, M.~van~Lambalgen, and H.~van~Maaren, \emph{A new method to construct lower bounds for Van der Waerden numbers}, Electron.\ J.\ Combin.\ \textbf{14} (2007), \#R6.
+\bibitem{RabungLotts2012} J.~R.~Rabung and M.~T.~Lotts, \emph{Using components to construct lower bounds for van der Waerden numbers}, Electron.\ J.\ Combin.\ \textbf{19} (2012), \#P34.
+\bibitem{WetzlerHeuleHunt2014} N.~Wetzler, M.~J.~H.~Heule, and W.~A.~Hunt~Jr., \emph{DRAT-trim: Efficient checking and trimming using expressive clausal proofs}, in SAT 2014, LNCS 8561, pp.~422--429.
+\end{thebibliography}
+\end{document}
