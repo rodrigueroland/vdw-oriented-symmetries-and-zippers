@@ -1,0 +1,21 @@
+{
+  "title": "Oriented Point Symmetries, Block-Permutation Zippers, and the Reflection-Symmetry Gap in Van der Waerden Numbers W(r, 3)",
+  "description": "Complete exact classification of oriented point-symmetric 3-AP-free colorings across all 17 conjugacy classes of S_2, S_3, S_4, and S_5 (proving a reflection-symmetry gap of at least 45 integers at r = 5), universal impossibility of all 120 S_5 block-permutation zippers at N = 171 (periods 1 <= p <= 85), and a mod-3 palette decomposition of W(6, 3) > 225. Includes PDF manuscript, 34 SAT witness colorings, textbook CNF encodings, DRAT proofs verified by drat-trim, and a zero-dependency Python 3 verifier.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Roland, Rodrigue",
+      "orcid": "0009-0007-1319-7083"
+    }
+  ],
+  "keywords": [
+    "Van der Waerden numbers",
+    "Ramsey theory",
+    "arithmetic progressions",
+    "SAT solving",
+    "DRAT proofs",
+    "combinatorics"
+  ],
+  "license": "cc-by-4.0"
+}
